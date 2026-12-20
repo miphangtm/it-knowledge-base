@@ -35,7 +35,7 @@ I wrote these guides from issues I resolved during my ICT support internship. Ea
 ## Related
 
 - [IT Admin PowerShell Toolkit](https://github.com/miphangtm/it-admin-powershell-toolkit): scripts that automate onboarding, password resets, offboarding and licence reports
-- [ClearDesk](https://github.com/miphangtm/AI-Powered-IT-Support-Ticketing-System): an AI-powered helpdesk ticketing system I built
+- [ClearDesk](https://github.com/miphangtm/ClearDesk): an AI-powered helpdesk ticketing system I built
 
 ## License
 
